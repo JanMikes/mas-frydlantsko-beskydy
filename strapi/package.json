@@ -10,15 +10,15 @@
     "strapi": "strapi"
   },
   "dependencies": {
-    "@strapi/plugin-color-picker": "^5.22.0",
-    "@strapi/plugin-users-permissions": "^5.22.0",
-    "@strapi/strapi": "^5.22.0",
-    "@yunusemrejs/drag-drop-content-types-strapi5": "^1.0.11",
+    "@strapi/plugin-color-picker": "5.65.0",
+    "@strapi/plugin-users-permissions": "5.65.0",
+    "@strapi/strapi": "5.65.0",
+    "@yunusemrejs/drag-drop-content-types-strapi5": "^1.1.0",
     "pg": "^8.6.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
-    "react-router-dom": "^6.0.0",
-    "strapi-v5-plugin-populate-deep": "^4.0.4",
+    "react-router-dom": "^6.30.6",
+    "strapi-v5-plugin-populate-deep": "^4.3.3",
     "styled-components": "^6.0.0"
   },
   "author": {
