@@ -24,5 +24,8 @@
   "author": {
     "name": "Jan Mikeš"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "overrides": {
+    "vite": "6.4.6"
+  }
 }
