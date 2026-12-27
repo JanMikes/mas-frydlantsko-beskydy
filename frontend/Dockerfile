@@ -4,7 +4,8 @@ ENV APP_ENV="prod" \
     APP_DEBUG=0 \
     PHP_OPCACHE_VALIDATE_TIMESTAMPS=0
 
-RUN rm $PHP_INI_DIR/conf.d/docker-php-ext-xdebug.ini
+# The base image has named this file both docker-php-ext-xdebug.ini and xx-php-ext-xdebug.ini
+RUN rm $PHP_INI_DIR/conf.d/*php-ext-xdebug.ini
 
 COPY --link --chmod=755 docker-entrypoint.sh /usr/local/bin/docker-php-entrypoint
 
